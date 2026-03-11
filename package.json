@@ -1,0 +1,11 @@
+﻿{
+  "name": "climate-smart-ai",
+  "version": "1.0.0",
+  "description": "Climate Smart AI - Climate Aware Tree Plantation & Carbon Impact Tracker",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "echo Please run backend and frontend separately - see README.md"
+  }
+}
